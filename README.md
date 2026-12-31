@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/bkcelgoog-ops/curling-clash/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/bkcelgoog-ops/curling-clash/reward.svg)
+
 # Curling Clash — a complete curling game in one HTML file
 
 Open `index.html` in any modern browser. No build step, no dependencies, no network calls.
